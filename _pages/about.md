@@ -134,18 +134,18 @@ redirect_from:
       </article>
 
       <article class="pub-card">
-        <p class="pub-card__meta pub-card__meta--journal">TSE 2026 | Third author</p>
+        <p class="pub-card__meta pub-card__meta--journal">TSE | Third author</p>
         <h3>ConfuScope: A Multi-Agent Framework via Hybrid Search and Content-Aware Analysis for Robust Package Confusion Detection</h3>
         <p>Yu Li, Wei Ma, <strong>Zhi Chen</strong>, Ye Liu, Lingxiao Jiang, Junyi Tao, Hao Liu, Yongqiang Lyu, Qiang Hu</p>
-        <p>IEEE Transactions on Software Engineering (TSE), 2026.</p>
+        <p>IEEE Transactions on Software Engineering (TSE), published in 2026.</p>
         <p class="pub-card__links"><a href="https://arxiv.org/pdf/2604.16309" target="_blank" rel="noopener">Paper</a></p>
       </article>
 
       <article class="pub-card">
-        <p class="pub-card__meta pub-card__meta--journal">TOSEM (Accepted 2026) | Second author</p>
+        <p class="pub-card__meta pub-card__meta--journal">TOSEM | Second author</p>
         <h3>Same Signal, Different Semantics: A Cross-Framework Behavioral Analysis of Software Engineering Agents</h3>
         <p>Wei Ma, <strong>Zhi Chen</strong>, Jingxu Gu, Tianling Li, Shangqing Liu, Lingxiao Jiang</p>
-        <p>ACM Transactions on Software Engineering and Methodology (TOSEM).</p>
+        <p>ACM Transactions on Software Engineering and Methodology (TOSEM), accepted in 2026.</p>
         <p class="pub-card__links"><a href="https://arxiv.org/pdf/2605.18332" target="_blank" rel="noopener">Paper</a></p>
       </article>
 
