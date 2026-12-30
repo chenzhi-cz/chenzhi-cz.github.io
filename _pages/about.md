@@ -142,19 +142,19 @@ redirect_from:
       </article>
 
       <article class="pub-card">
+        <p class="pub-card__meta pub-card__meta--journal">TOSEM (Accepted 2026) | Second author</p>
+        <h3>Same Signal, Different Semantics: A Cross-Framework Behavioral Analysis of Software Engineering Agents</h3>
+        <p>Wei Ma, <strong>Zhi Chen</strong>, Jingxu Gu, Tianling Li, Shangqing Liu, Lingxiao Jiang</p>
+        <p>ACM Transactions on Software Engineering and Methodology (TOSEM).</p>
+        <p class="pub-card__links"><a href="https://arxiv.org/pdf/2605.18332" target="_blank" rel="noopener">Paper</a></p>
+      </article>
+
+      <article class="pub-card">
         <p class="pub-card__meta pub-card__meta--conference">ML4CS 2025 | Third author</p>
         <h3>AgentGuard: An Active Threat Discovery System for Package Confusion Using Multi-Agent Collaboration</h3>
         <p>Wei Ma, Yu Li, <strong>Zhi Chen</strong>, Ye Liu, Lingxiao Jiang, Qiang Hu, Junyi Tao</p>
         <p>7th International Conference on Machine Learning for Cyber Security (ML4CS 2025).</p>
         <p class="pub-card__links"><a href="https://ink.library.smu.edu.sg/cgi/viewcontent.cgi?article=11639&amp;context=sis_research" target="_blank" rel="noopener">Paper</a></p>
-      </article>
-
-      <article class="pub-card">
-        <p class="pub-card__meta pub-card__meta--journal">TOSEM | Second author</p>
-        <h3>Same Signal, Different Semantics: A Cross-Framework Behavioral Analysis of Software Engineering Agents</h3>
-        <p>Wei Ma, <strong>Zhi Chen</strong>, Jingxu Gu, Tianling Li, Shangqing Liu, Lingxiao Jiang</p>
-        <p>Accepted for publication in ACM Transactions on Software Engineering and Methodology (TOSEM).</p>
-        <p class="pub-card__links"><a href="https://arxiv.org/pdf/2605.18332" target="_blank" rel="noopener">Paper</a></p>
       </article>
 
       <article class="pub-card">
