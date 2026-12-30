@@ -150,10 +150,10 @@ redirect_from:
       </article>
 
       <article class="pub-card">
-        <p class="pub-card__meta pub-card__meta--preprint">arXiv preprint | Second author</p>
+        <p class="pub-card__meta pub-card__meta--journal">TOSEM | Second author</p>
         <h3>Same Signal, Different Semantics: A Cross-Framework Behavioral Analysis of Software Engineering Agents</h3>
         <p>Wei Ma, <strong>Zhi Chen</strong>, Jingxu Gu, Tianling Li, Shangqing Liu, Lingxiao Jiang</p>
-        <p>arXiv preprint arXiv:2605.18332.</p>
+        <p>Accepted for publication in ACM Transactions on Software Engineering and Methodology (TOSEM).</p>
         <p class="pub-card__links"><a href="https://arxiv.org/pdf/2605.18332" target="_blank" rel="noopener">Paper</a></p>
       </article>
 
